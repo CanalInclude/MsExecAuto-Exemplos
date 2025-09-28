@@ -1,0 +1,1 @@
+# Exemplos de MsExecAuto diversos para o Protheus
